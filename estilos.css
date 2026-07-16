@@ -1,0 +1,56 @@
+body {
+    background-color: #f3f4f6;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor-formulario {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #6d28d9, #a855f7);
+    color: white;
+    padding: 30px;
+}
+
+form { padding: 30px; }
+
+fieldset { border: none; margin-bottom: 20px; }
+legend { font-weight: bold; color: #7e22ce; margin-bottom: 10px; }
+
+label { display: block; font-weight: 600; margin-top: 10px; font-size: 0.9em; }
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.fila { display: flex; gap: 20px; }
+.columna { flex: 1; }
+
+.radio-group { display: flex; gap: 15px; margin-top: 10px; }
+
+.botones { display: flex; justify-content: space-between; margin-top: 30px; }
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button[type="submit"] { background-color: #7e22ce; color: white; }
+button[type="reset"] { background-color: #f3f4f6; border: 1px solid #d1d5db; }
